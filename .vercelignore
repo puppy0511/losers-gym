@@ -1,0 +1,7 @@
+.data
+.next
+.next-demo
+.claude
+.env*
+tests
+scripts

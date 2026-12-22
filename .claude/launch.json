@@ -1,0 +1,4 @@
+{"version":"0.0.1","configurations":[
+ {"name":"gueltig","runtimeExecutable":"npm","runtimeArgs":["run","dev"],"port":3000},
+ {"name":"gueltig-demo","runtimeExecutable":"npm","runtimeArgs":["run","demo"],"port":3100}
+]}

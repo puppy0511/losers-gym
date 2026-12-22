@@ -1,0 +1,17 @@
+export const SIGNS: Record<string, { emoji: string; name: string }> = {
+  peace: { emoji: "✌️", name: "Peace" },
+  daumen: { emoji: "👍", name: "Daumen hoch" },
+  runter: { emoji: "👎", name: "Daumen runter" },
+  hoerner: { emoji: "🤘", name: "Hörner" },
+  shaka: { emoji: "🤙", name: "Shaka" },
+  ok: { emoji: "👌", name: "OK-Zeichen" },
+  faust: { emoji: "✊", name: "Faust" },
+  eins: { emoji: "☝️", name: "Zeigefinger hoch" },
+  hand: { emoji: "✋", name: "Flache Hand" },
+  daumendruecken: { emoji: "🤞", name: "Gekreuzte Finger" },
+  spock: { emoji: "🖖", name: "Vulkaniergruß" },
+  liebe: { emoji: "🤟", name: "Daumen, Zeige- und kleiner Finger" },
+  prise: { emoji: "🤏", name: "Kleines bisschen" },
+  links: { emoji: "👈", name: "Finger nach links" },
+  unten: { emoji: "👇", name: "Finger nach unten" },
+};

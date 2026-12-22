@@ -1,0 +1,31 @@
+{
+  "name": "losers-gym",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "node --test --no-warnings \"tests/*.test.ts\"",
+    "demo:seed": "DATA_DIR=.data/demo node --no-warnings scripts/demo.ts",
+    "demo": "NEXT_DIST=.next-demo DATA_DIR=.data/demo next dev -p 3100"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.3",
+    "next": "^16.5.3",
+    "postgres": "^4.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "web-push": "^4.0.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite-socket": "0.3.4",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/web-push": "^3.6.4",
+    "typescript": "^7.1.2"
+  }
+}
